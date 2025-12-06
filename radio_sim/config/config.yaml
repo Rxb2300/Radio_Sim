@@ -1,0 +1,9 @@
+logging:
+  level: DEBUG
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(filename)s:%(lineno)d - %(message)s"
+  write_to_file: true
+  file_path: "logs/radio_sim.log"
+  max_file_size: 10 # in MB
+  backup_count: 5
+  console_output: true
+  
